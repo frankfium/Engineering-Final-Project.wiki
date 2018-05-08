@@ -1,5 +1,4 @@
 **Frank Fiumara**
-* **5/4/2018**
 *  **Final Project Github Wiki**
     >  4 Parts: Introduction, Project Summary:Hardware,Project Summary:Software, Conclusion
 
