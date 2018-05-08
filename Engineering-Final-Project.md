@@ -49,6 +49,8 @@
 * After the code checks to see that the level is less than the final, the code then compares the computer's array to the user array with a few circumstances. 
 * Using mostly if statements, If the user array does not match the computer array exactly, the failure method runs. 
 * If the user array matches the sequence the correct method runs, at the end of the correct sequence the level is increased with `level++;`. If the level then reaches the final which happens to be 4, (can be changed) then the game is over and the `youwin();` method runs.
+
+
 * The most time consuming part of the project for me was definitely comparing the arrays to one another. After this, the basic structure of the game was pretty easy to approach and a lot of the small details required were simply cosmetics that needed to be implemented.
 
 ***
