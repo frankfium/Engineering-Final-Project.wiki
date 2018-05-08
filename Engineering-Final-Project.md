@@ -15,7 +15,7 @@
 * This final project consisted of both hardware and software. The task was to create a Simon Says game using 3 LEDs and 3 buttons with corresponding controls. Each time the game runs, it gets one light longer in the sequence. 
 ***
  **Project Summary: Hardware**
-* The first thing that I did at the start of this project was completely layout the design of the hardware in tinkercad which made it easily accessible and changeable.![](https://www.imgur.com/a/EECN5Hl)
+* The first thing that I did at the start of this project was completely layout the design of the hardware in tinkercad which made it easily accessible and changeable.![Imgur](http://imgur.com/a/EECN5Hl)
 
 
 ***
