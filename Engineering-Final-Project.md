@@ -29,6 +29,7 @@
 
 ![finalcircuit](https://user-images.githubusercontent.com/33582916/39784115-55ab7594-52e5-11e8-951b-59a1ec72510a.jpg)
 
+
 * The short explanation of the circuit consists of this: The 10k ohm resistors should be connected to the 5 volt power supply.
 * in between each resistor and button should be wire going to a digital connection on the arduino.
 * The other terminal of the button should be grounded 
@@ -36,6 +37,8 @@
 * The anode of the LEDs should have the 330 ohm resistor in parallel
 * The other end of the LED resistors should connect to 3 digital connections on the arduino
 * One side of the speaker should be grounded and the other should be connected to a digital pin
+
+![fritzing](https://user-images.githubusercontent.com/33582916/39787159-f1742230-52f1-11e8-97a4-71b1e538f61f.JPG)
 
 ***
  **Project Summary: Software**
